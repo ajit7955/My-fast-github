@@ -1,398 +1,190 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>DevConf 2026 | Developer Conference</title>
-
-    <meta name="description" content="Join the premier developer conference of 2026.">
-
-    <!-- CSS File -->
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="DevConf 2026 — Code. Connect. Create. Join developers, engineers, and builders for three days of ideas and innovation.">
+  <meta name="theme-color" content="#080d1b">
+  <title>DevConf 2026 | Code. Connect. Create.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
 </head>
-
 <body>
+  <!-- NAVBAR -->
+  <nav class="navbar" aria-label="Main navigation">
+    <a class="logo" href="#home" aria-label="DevConf 2026 home">DEVCONF<span>2026</span></a>
+    <ul class="nav-links">
+      <li><a href="#speakers">Speakers</a></li>
+      <li><a href="#schedule">Schedule</a></li>
+      <li><a href="#tracks">Tracks</a></li>
+      <li><a href="#venue">Venue</a></li>
+      <li><a href="#blog">Blog</a></li>
+    </ul>
+    <a class="button button-small nav-cta" href="#pricing">Register Now <span aria-hidden="true">↗</span></a>
+  </nav>
 
-    <!-- ================= NAVBAR ================= -->
-    <nav class="navbar">
-
-        <a href="#" class="logo">
-            <img src="assets/logo.png" alt="DevConf Logo">
-        </a>
-
-        <ul class="nav-links">
-            <li><a href="#speakers">Speakers</a></li>
-            <li><a href="#schedule">Schedule</a></li>
-            <li><a href="#tracks">Tracks</a></li>
-            <li><a href="#venue">Venue</a></li>
-            <li><a href="#blog">Blog</a></li>
-        </ul>
-
-        <a href="#pricing" class="register-btn">
-            Register Now
-        </a>
-
-    </nav>
-
-
-    <!-- ================= HERO SECTION ================= -->
-    <header class="hero">
-
-        <div class="hero-content">
-
-            <h1>
-                Code. <span>Connect.</span> Create
-            </h1>
-
-            <p>
-                Join 4,000+ engineers, founders, and builders at the premier
-                developer conference of 2026. Three days of cutting-edge talks,
-                hands-on workshops, and meaningful connections.
-            </p>
-
-            <a href="#pricing" class="btn">
-                Register Now
-            </a>
-
+  <main>
+    <!-- HERO -->
+    <header class="hero" id="home">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow hero-eyebrow"><span class="live-dot"></span> THE DEVELOPER EVENT OF THE YEAR · DHAKA</p>
+        <h1>Code. <em>Connect.</em><br class="mobile-break"> Create.</h1>
+        <p class="hero-copy">Three days of bold ideas, practical knowledge, and meaningful connections. Meet the people shaping what comes next in technology.</p>
+        <a class="button" href="#pricing">Register Now <span aria-hidden="true">↗</span></a>
+        <div class="hero-meta">
+          <span><strong>18–20</strong> September 2026</span>
+          <span class="meta-divider"></span>
+          <span><strong>3 days</strong> of innovation</span>
+          <span class="meta-divider"></span>
+          <span><strong>4,000+</strong> builders</span>
         </div>
-
+      </div>
+      <a class="scroll-cue" href="#speakers"><span></span> SCROLL TO EXPLORE</a>
     </header>
 
-
-    <!-- ================= SPEAKERS SECTION ================= -->
-    <section class="speakers section" id="speakers">
-
-        <div class="section-heading">
-            <h2>Meet the Speakers</h2>
-            <p>Learn from some of the brightest minds in technology.</p>
-        </div>
-
-        <div class="speaker-grid">
-
-            <!-- Speaker 1 -->
-            <div class="speaker-card">
-
-                <img src="assets/andrej.png" alt="Andrej Karpathy">
-
-                <div class="speaker-info">
-                    <small>AI / ML</small>
-                    <h3>Andrej Karpathy</h3>
-                    <p>Pretraining team, Anthropic</p>
-                </div>
-
-            </div>
-
-
-            <!-- Speaker 2 -->
-            <div class="speaker-card">
-
-                <img src="assets/demis.png" alt="Demis Hassabis">
-
-                <div class="speaker-info">
-                    <small>CLOUD & DEVOPS</small>
-                    <h3>Demis Hassabis</h3>
-                    <p>Co-Founder and CEO, Google DeepMind</p>
-                </div>
-
-            </div>
-
-
-            <!-- Speaker 3 -->
-            <div class="speaker-card">
-
-                <img src="assets/gary.png" alt="Gary Marcus">
-
-                <div class="speaker-info">
-                    <small>FRONTEND</small>
-                    <h3>Gary Marcus</h3>
-                    <p>Staff Engineer, Vercel</p>
-                </div>
-
-            </div>
-
-
-            <!-- Speaker 4 -->
-            <div class="speaker-card">
-
-                <img src="assets/mustafa.png" alt="Mustafa Suleyman">
-
-                <div class="speaker-info">
-                    <small>SECURITY</small>
-                    <h3>Mustafa Suleyman</h3>
-                    <p>CEO of Microsoft AI</p>
-                </div>
-
-            </div>
-
-        </div>
-
+    <!-- SPEAKERS -->
+    <section class="section speakers-section" id="speakers">
+      <div class="section-heading">
+        <p class="eyebrow">THE PEOPLE BEHIND THE IDEAS</p>
+        <h2>Meet the <span class="gradient-text">Speakers</span></h2>
+        <p>Learn from practitioners building products, platforms, and teams at the edge of technology.</p>
+      </div>
+      <div class="speaker-grid">
+        <article class="speaker-card">
+          <div class="speaker-photo"><img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=900&q=85" alt="Portrait of speaker Alex Morgan" loading="lazy"><span class="speaker-number">01</span></div>
+          <div class="speaker-info"><span class="track-tag">AI / MACHINE LEARNING</span><h3>Alex Morgan</h3><p>AI Research Lead · Northstar Labs</p></div>
+        </article>
+        <article class="speaker-card">
+          <div class="speaker-photo"><img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=900&q=85" alt="Portrait of speaker Sarah Chen" loading="lazy"><span class="speaker-number">02</span></div>
+          <div class="speaker-info"><span class="track-tag">CLOUD &amp; DEVOPS</span><h3>Sarah Chen</h3><p>Platform Engineering Director · CloudForge</p></div>
+        </article>
+        <article class="speaker-card">
+          <div class="speaker-photo"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=900&q=85" alt="Portrait of speaker Daniel Reed" loading="lazy"><span class="speaker-number">03</span></div>
+          <div class="speaker-info"><span class="track-tag">FRONTEND ENGINEERING</span><h3>Daniel Reed</h3><p>Principal UI Engineer · PixelWorks</p></div>
+        </article>
+        <article class="speaker-card">
+          <div class="speaker-photo"><img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=900&q=85" alt="Portrait of speaker Maya Patel" loading="lazy"><span class="speaker-number">04</span></div>
+          <div class="speaker-info"><span class="track-tag">CYBERSECURITY</span><h3>Maya Patel</h3><p>Security Architect · Sentinel Systems</p></div>
+        </article>
+      </div>
     </section>
 
-
-    <!-- ================= SCHEDULE SECTION ================= -->
-    <section class="schedule section" id="schedule">
-
-        <div class="section-heading">
-            <h2>Conference Schedule</h2>
-            <p>Three days of learning, networking, and innovation.</p>
-        </div>
-
-        <div class="schedule-content">
-
-            <div class="schedule-item">
-                <span>Day 01</span>
-                <h3>Opening & AI Innovation</h3>
-                <p>Keynote sessions, AI talks, and networking.</p>
-            </div>
-
-            <div class="schedule-item">
-                <span>Day 02</span>
-                <h3>Workshops & Development</h3>
-                <p>Hands-on workshops and technical sessions.</p>
-            </div>
-
-            <div class="schedule-item">
-                <span>Day 03</span>
-                <h3>Future of Technology</h3>
-                <p>Future-focused talks and closing ceremony.</p>
-            </div>
-
-        </div>
-
+    <!-- SCHEDULE -->
+    <section class="section schedule-section" id="schedule">
+      <div class="section-heading">
+        <p class="eyebrow">THREE DAYS. ONE COMMUNITY.</p>
+        <h2>A look at the <span class="gradient-text">Schedule</span></h2>
+        <p>Get inspired, get hands-on, and leave with ideas you can put to work.</p>
+      </div>
+      <div class="schedule-grid">
+        <article class="schedule-card"><span class="day-label">DAY 01 · 18 SEP</span><div class="schedule-icon">✳</div><h3>Ideas &amp; Intelligence</h3><p>Opening keynote, responsible AI, machine learning in production, and an evening community mixer.</p><a href="#pricing" class="text-link">Explore passes ↗</a></article>
+        <article class="schedule-card"><span class="day-label">DAY 02 · 19 SEP</span><div class="schedule-icon">⌘</div><h3>Build &amp; Ship</h3><p>Hands-on cloud labs, frontend performance clinics, secure coding workshops, and team challenges.</p><a href="#pricing" class="text-link">Explore passes ↗</a></article>
+        <article class="schedule-card"><span class="day-label">DAY 03 · 20 SEP</span><div class="schedule-icon">↗</div><h3>What's Next</h3><p>Engineering leadership, emerging tools, project showcases, career conversations, and closing talks.</p><a href="#pricing" class="text-link">Explore passes ↗</a></article>
+      </div>
     </section>
 
-
-    <!-- ================= TRACKS SECTION ================= -->
-    <section class="tracks section" id="tracks">
-
-        <div class="section-heading">
-            <h2>Explore Our Tracks</h2>
-            <p>Discover the latest technologies and development trends.</p>
-        </div>
-
-        <div class="track-grid">
-
-            <div class="track-card">
-                <h3>AI & Machine Learning</h3>
-                <p>Explore artificial intelligence and intelligent systems.</p>
-            </div>
-
-            <div class="track-card">
-                <h3>Cloud & DevOps</h3>
-                <p>Build scalable systems and modern infrastructure.</p>
-            </div>
-
-            <div class="track-card">
-                <h3>Frontend Development</h3>
-                <p>Create modern, accessible, and beautiful interfaces.</p>
-            </div>
-
-            <div class="track-card">
-                <h3>Cybersecurity</h3>
-                <p>Learn security practices and protect digital systems.</p>
-            </div>
-
-        </div>
-
+    <!-- TRACKS -->
+    <section class="section tracks-section" id="tracks">
+      <div class="section-heading">
+        <p class="eyebrow">FOLLOW YOUR CURIOSITY</p>
+        <h2>Explore the <span class="gradient-text">Tracks</span></h2>
+        <p>Choose a path, discover a new discipline, or connect the dots across the stack.</p>
+      </div>
+      <div class="track-grid">
+        <article class="track-card"><span class="track-index">01 / THINK</span><div class="track-symbol">◎</div><h3>AI &amp; Machine Learning</h3><p>From practical LLM applications to model evaluation and responsible AI.</p></article>
+        <article class="track-card"><span class="track-index">02 / SCALE</span><div class="track-symbol">⌁</div><h3>Cloud &amp; DevOps</h3><p>Design resilient infrastructure, automate delivery, and scale with confidence.</p></article>
+        <article class="track-card"><span class="track-index">03 / CREATE</span><div class="track-symbol">▤</div><h3>Frontend Development</h3><p>Build accessible, fast, thoughtful interfaces that people love to use.</p></article>
+        <article class="track-card"><span class="track-index">04 / PROTECT</span><div class="track-symbol">◇</div><h3>Cybersecurity</h3><p>Understand modern threats and make security part of every release.</p></article>
+      </div>
     </section>
 
-
-    <!-- ================= PRICING SECTION ================= -->
-    <section class="pricing section" id="pricing">
-
-        <div class="section-heading">
-            <h2>Secure Your Spot</h2>
-            <p>Early-bird pricing ends August 15, 2026.</p>
+    <!-- AI CHALLENGE / ORIGINAL SECTION -->
+    <section class="innovation-section" id="challenge">
+      <div class="innovation-glow"></div>
+      <div class="innovation-inner">
+        <div class="innovation-copy">
+          <p class="eyebrow">THE DEVCONF 48-HOUR CHALLENGE</p>
+          <h2>Big ideas.<br><span class="gradient-text">Real-world impact.</span></h2>
+          <p>Team up with curious minds and turn a meaningful problem into a working prototype. Build for people, pitch your thinking, and learn from mentors along the way.</p>
+          <a class="button button-light" href="#pricing">Join the challenge <span aria-hidden="true">↗</span></a>
         </div>
-
-        <div class="pricing-container">
-
-            <!-- Standard -->
-            <div class="pricing-card">
-
-                <h5>STANDARD</h5>
-
-                <h3 class="price">$399</h3>
-
-                <span class="price-description">per person</span>
-
-                <ul>
-                    <li>✓ Access to all 3 conference days</li>
-                    <li>✓ 48 curated technical talks</li>
-                    <li>✓ 2 workshop sessions</li>
-                    <li>✓ Networking lunch & coffee breaks</li>
-                    <li>✓ Conference swag bag</li>
-                    <li>✓ Digital recordings (30 days)</li>
-                </ul>
-
-                <a href="#venue" class="pricing-btn">
-                    Get Standard
-                </a>
-
-            </div>
-
-
-            <!-- Pro -->
-            <div class="pricing-card pro">
-
-                <span class="popular">MOST POPULAR</span>
-
-                <h5>PRO</h5>
-
-                <h3 class="price">$749</h3>
-
-                <span class="price-description">per person</span>
-
-                <ul>
-                    <li>✓ Everything in Standard</li>
-                    <li>✓ Unlimited workshop access</li>
-                    <li>✓ Speaker meet & greet</li>
-                    <li>✓ VIP networking dinner</li>
-                    <li>✓ Lifetime recording access</li>
-                    <li>✓ 1-on-1 mentorship</li>
-                </ul>
-
-                <a href="#venue" class="pricing-btn">
-                    Get Pro
-                </a>
-
-            </div>
-
-
-            <!-- Team -->
-            <div class="pricing-card">
-
-                <h5>TEAM</h5>
-
-                <h3 class="price">$5,999</h3>
-
-                <span class="price-description">up to 10 people</span>
-
-                <ul>
-                    <li>✓ Everything in Pro</li>
-                    <li>✓ Dedicated team lounge</li>
-                    <li>✓ Private workshop booking</li>
-                    <li>✓ Company logo placement</li>
-                    <li>✓ Recruitment booth</li>
-                    <li>✓ Priority support</li>
-                </ul>
-
-                <a href="#venue" class="pricing-btn">
-                    Contact Us
-                </a>
-
-            </div>
-
+        <div class="challenge-panel">
+          <div class="panel-top"><span class="panel-dot"></span><span class="panel-dot"></span><span class="panel-dot"></span><span class="panel-title">CHALLENGE / 2026</span></div>
+          <div class="challenge-stat"><strong>48<span>H</span></strong><small>TO MAKE IT REAL</small></div>
+          <div class="challenge-steps">
+            <div><b>01</b><span><strong>Find a problem</strong><small>Choose a challenge that matters.</small></span></div>
+            <div><b>02</b><span><strong>Build together</strong><small>Prototype with a cross-skilled team.</small></span></div>
+            <div><b>03</b><span><strong>Show the world</strong><small>Demo your idea to mentors and peers.</small></span></div>
+          </div>
+          <div class="panel-footer"><span>AI · CLIMATE · ACCESSIBILITY · SECURITY</span><span>● OPEN</span></div>
         </div>
-
+      </div>
     </section>
 
-
-    <!-- ================= VENUE SECTION ================= -->
-    <section class="venue section" id="venue">
-
-        <div class="section-heading">
-            <h2>Join Us in Dhaka</h2>
-            <p>Connect with developers from around the world.</p>
-        </div>
-
-        <div class="venue-content">
-
-            <h3>International Convention Center</h3>
-
-            <p>
-                Dhaka, Bangladesh
-            </p>
-
-            <a href="#pricing" class="btn">
-                Get Your Ticket
-            </a>
-
-        </div>
-
+    <!-- PRICING -->
+    <section class="section pricing-section" id="pricing">
+      <div class="section-heading">
+        <p class="eyebrow">YOUR NEXT CHAPTER STARTS HERE</p>
+        <h2>Secure Your <span class="gradient-text">Spot</span></h2>
+        <p>Pick the pass that fits your goals. Every ticket gets you into the conversation.</p>
+      </div>
+      <div class="pricing-grid">
+        <article class="price-card">
+          <div><span class="plan-label">THE ESSENTIALS</span><h3>Standard</h3><p class="price">$399 <small>/ person</small></p><p class="plan-description">For curious developers ready to learn and connect.</p></div>
+          <ul><li>All 3 conference days</li><li>Access to 48 technical talks</li><li>2 hands-on workshops</li><li>Networking lunch &amp; coffee</li><li>Conference welcome kit</li><li>30-day session replay access</li></ul>
+          <a class="price-button" href="mailto:hello@devconf.example?subject=Standard%20Pass">Get Standard <span>↗</span></a>
+        </article>
+        <article class="price-card featured">
+          <span class="popular-label">MOST POPULAR</span>
+          <div><span class="plan-label">THE FULL EXPERIENCE</span><h3>Pro</h3><p class="price">$749 <small>/ person</small></p><p class="plan-description">For builders who want to go deeper and meet the experts.</p></div>
+          <ul><li>Everything in Standard</li><li>Unlimited workshop access</li><li>Speaker meet &amp; greet</li><li>VIP networking dinner</li><li>Lifetime session recordings</li><li>Small-group mentor session</li></ul>
+          <a class="price-button" href="mailto:hello@devconf.example?subject=Pro%20Pass">Get Pro <span>↗</span></a>
+        </article>
+        <article class="price-card">
+          <div><span class="plan-label">BETTER TOGETHER</span><h3>Team</h3><p class="price">$5,999 <small>/ up to 10</small></p><p class="plan-description">For teams that want to learn, share, and grow together.</p></div>
+          <ul><li>Everything in Pro for 10 people</li><li>Reserved team seating</li><li>Private workshop booking</li><li>Company recognition</li><li>Dedicated team contact</li><li>Priority event support</li></ul>
+          <a class="price-button" href="mailto:hello@devconf.example?subject=Team%20Pass">Contact Us <span>↗</span></a>
+        </article>
+      </div>
+      <p class="pricing-note">Need help choosing? <a href="mailto:hello@devconf.example">Talk to our team</a>.</p>
     </section>
 
-
-    <!-- ================= BLOG SECTION ================= -->
-    <section class="blog section" id="blog">
-
-        <div class="section-heading">
-            <h2>Latest Updates</h2>
-            <p>Stay connected with the developer community.</p>
-        </div>
-
-        <div class="blog-content">
-
-            <h3>What's Coming to DevConf 2026?</h3>
-
-            <p>
-                Discover exciting sessions, workshops, and opportunities
-                to connect with developers and industry leaders.
-            </p>
-
-        </div>
-
+    <!-- VENUE -->
+    <section class="venue-section" id="venue">
+      <div class="venue-image" role="img" aria-label="Modern conference venue auditorium"></div>
+      <div class="venue-copy"><p class="eyebrow">MEET US IN DHAKA</p><h2>One city.<br><span class="gradient-text">A thousand connections.</span></h2><p>Join us in Dhaka, Bangladesh, for three days of ideas, collaboration, and community. Venue details and attendee travel information will be shared with registered guests.</p><a class="button" href="#pricing">Plan your visit <span aria-hidden="true">↗</span></a></div>
     </section>
 
-
-    <!-- ================= FAQ SECTION ================= -->
-    <section class="faq section">
-
-        <div class="section-heading">
-            <h2>Frequently Asked Questions</h2>
-        </div>
-
-        <div class="faq-container">
-
-            <div class="faq-item">
-                <h3>Where is the event located?</h3>
-                <p>
-                    International Convention Center, Dhaka, Bangladesh.
-                </p>
-            </div>
-
-            <div class="faq-item">
-                <h3>Will sessions be recorded?</h3>
-                <p>
-                    Yes. All Pro and Team ticket holders receive full recordings.
-                </p>
-            </div>
-
-            <div class="faq-item">
-                <h3>Is lunch included?</h3>
-                <p>
-                    Yes. Lunch, snacks, and coffee breaks are included.
-                </p>
-            </div>
-
-            <div class="faq-item">
-                <h3>Can I get a refund?</h3>
-                <p>
-                    Yes. Refunds are available up to 14 days before the event.
-                </p>
-            </div>
-
-        </div>
-
+    <!-- BLOG / UPDATES -->
+    <section class="section blog-section" id="blog">
+      <div class="section-heading">
+        <p class="eyebrow">FROM THE DEVCONF TEAM</p>
+        <h2>Notes from the <span class="gradient-text">Community</span></h2>
+        <p>Ideas and updates to help you get more from the conference.</p>
+      </div>
+      <div class="blog-grid">
+        <article class="blog-card"><span class="blog-category">PREPARATION · 5 MIN READ</span><h3>Make the most of a developer conference</h3><p>A few thoughtful ways to plan your sessions, meet new people, and turn conversations into lasting connections.</p><a href="#pricing" class="text-link">Read the guide ↗</a></article>
+        <article class="blog-card"><span class="blog-category">COMMUNITY · 4 MIN READ</span><h3>Why sharing what you build matters</h3><p>Project demos are more than presentations. They are a chance to exchange feedback and discover unexpected collaborators.</p><a href="#challenge" class="text-link">Explore the challenge ↗</a></article>
+        <article class="blog-card"><span class="blog-category">LEARNING · 6 MIN READ</span><h3>Build a learning path that lasts</h3><p>Turn conference inspiration into a practical plan with small experiments, useful notes, and people who keep you moving.</p><a href="#tracks" class="text-link">Find your track ↗</a></article>
+      </div>
     </section>
 
-
-    <!-- ================= FOOTER ================= -->
+    <!-- FOOTER -->
     <footer class="footer">
-
-        <h3>DevConf 2026</h3>
-
-        <p>
-            Code. Connect. Create.
-        </p>
-
-        <p class="copyright">
-            © 2026 DevConf. All rights reserved.
-        </p>
-
+      <div class="footer-top">
+        <div class="footer-brand"><a class="logo footer-logo" href="#home">DEVCONF<span>2026</span></a><p>Code. Connect. Create.<br>Build what comes next.</p></div>
+        <div class="footer-social"><span class="eyebrow">FOLLOW THE CONVERSATION</span><div class="social-links">
+          <a href="https://www.linkedin.com/" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">in</a>
+          <a href="https://github.com/" aria-label="GitHub" target="_blank" rel="noopener noreferrer">gh</a>
+          <a href="https://www.instagram.com/" aria-label="Instagram" target="_blank" rel="noopener noreferrer">ig</a>
+          <a href="https://www.youtube.com/" aria-label="YouTube" target="_blank" rel="noopener noreferrer">▶</a>
+        </div></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 DEVCONF. ALL RIGHTS RESERVED.</span><a href="#home">BACK TO TOP ↑</a></div>
     </footer>
-
+  </main>
 </body>
 </html>
